@@ -1,6 +1,10 @@
 <?php
 include_once '../layoutInterno.php';
+include_once __DIR__ . '/../../Controller/CasasController.php';
+
+$casas = ConsultarCasas();
 ?>
+
 <!DOCTYPE html>
 <html lang="es">
 <?php IncludeCSS(); ?>
@@ -148,14 +152,11 @@ include_once '../layoutInterno.php';
                         <?php if (!empty($casas)): ?>
                             <?php foreach ($casas as $casa): ?>
                                 <?php
-                                $esDisponible = empty($casa['UsuarioAlquiler']);
-                                $estadoTexto  = $esDisponible ? 'Disponible' : 'Reservada';
+                                $esDisponible = $estadoTexto === 'Disponible';
+                                $estadoTexto  = $casa['Estado'];
                                 $badgeClass   = $esDisponible ? 'badge-disponible' : 'badge-reservada';
 
-                                $fechaFormateada = '—';
-                                if (!empty($casa['FechaAlquiler'])) {
-                                    $fechaFormateada = date('d/m/Y', strtotime($casa['FechaAlquiler']));
-                                }
+                                $fechaFormateada = $casa['FechaAlquilerFormateada'] ?: '—';
                                 ?>
                                 <tr>
                                     <td class="fw-medium">

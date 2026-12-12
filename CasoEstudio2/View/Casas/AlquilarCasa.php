@@ -1,8 +1,8 @@
 <?php
 include_once '../layoutInterno.php';
+include_once __DIR__ . '/../../Controller/CasasController.php';
 
-// Obtener únicamente las casas no alquiladas. No se quien es pero meta los datos ud JAJAJAJA.
-//$casasDisponibles = ConsultarCasasDisponibles();
+$casasDisponibles = ConsultarCasasDisponibles();
 ?>
 
 <!DOCTYPE html>
@@ -147,8 +147,7 @@ include_once '../layoutInterno.php';
                                 </div>
                             <?php endif; ?>
 
-                            <form id="formAlquilarCasa" action="../../Controller/CasaController.php" method="POST" novalidate>
-                                <input type="hidden" name="accion" value="alquilar">
+                            <form id="formAlquilarCasa" action="../../Controller/CasasController.php" method="POST" novalidate>
 
                                 <div class="mb-3">
                                     <label for="IdCasa" class="form-label form-label-casas">
@@ -181,14 +180,14 @@ include_once '../layoutInterno.php';
                                         Usuario que Alquila <span class="text-danger">*</span>
                                     </label>
                                     <input type="text" class="form-control input-casas" id="UsuarioAlquiler" name="UsuarioAlquiler"
-                                           placeholder="Ingrese el nombre del usuario" maxlength="100" required>
+                                           placeholder="Ingrese el nombre del usuario" maxlength="30" required>
                                     <div class="invalid-feedback" id="errorUsuario">
                                         El nombre del usuario es obligatorio (mínimo 3 caracteres).
                                     </div>
                                 </div>
 
                                 <div class="d-flex justify-content-between align-items-center pt-2 border-top">
-                                    <a href="consultarCasas.php" class="btn btn-volver">
+                                    <a href="ConsultarCasas.php" class="btn btn-volver">
                                         <i class="mdi mdi-arrow-left me-1"></i>Volver
                                     </a>
                                     <button type="submit" name="btnAlquilar" id="btnAlquilar" class="btn btn-ambar">

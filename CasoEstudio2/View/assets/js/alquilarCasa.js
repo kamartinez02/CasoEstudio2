@@ -16,10 +16,10 @@ $(document).ready(function () {
 
     $('#UsuarioAlquiler').on('input', function () {
         const valor = $(this).val().trim();
-        if (valor.length >= 3) {
-            $(this).removeClass('is-invalid').addClass('is-valid');
+        if (valor !== "") {
+          $(this).removeClass("is-invalid").addClass("is-valid");
         } else {
-            $(this).removeClass('is-valid');
+          $(this).removeClass("is-valid");
         }
     });
 
@@ -36,11 +36,11 @@ $(document).ready(function () {
             $('#IdCasa').removeClass('is-invalid').addClass('is-valid');
         }
 
-        if (usuario.length < 3) {
-            $('#UsuarioAlquiler').addClass('is-invalid');
-            esValido = false;
+        if (usuario === "") {
+          $("#UsuarioAlquiler").addClass("is-invalid");
+          esValido = false;
         } else {
-            $('#UsuarioAlquiler').removeClass('is-invalid').addClass('is-valid');
+          $("#UsuarioAlquiler").removeClass("is-invalid").addClass("is-valid");
         }
 
         if (!esValido) {

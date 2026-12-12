@@ -1,4 +1,4 @@
 <?php
-header("Location: View/Casas/consultarCasas.php");
+header("Location: View/Casas/ConsultarCasas.php");
 exit();
 ?>

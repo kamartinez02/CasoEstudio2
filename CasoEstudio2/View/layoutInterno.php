@@ -16,7 +16,7 @@ function MostrarSidebar() {
     <div class="container-scroller">
       <nav class="sidebar sidebar-offcanvas" id="sidebar">
         <div class="sidebar-brand-wrapper d-none d-lg-flex align-items-center justify-content-center fixed-top">
-          <a class="sidebar-brand brand-logo text-decoration-none px-3 py-2 rounded-3 shadow-sm" href="consultarCasas.php" style="background-color: rgba(251, 245, 223, 0.95) !important; border: 1px solid rgba(224, 216, 184, 0.8);">
+          <a class="sidebar-brand brand-logo text-decoration-none px-3 py-2 rounded-3 shadow-sm" href="ConsultarCasas.php" style="background-color: rgba(251, 245, 223, 0.95) !important; border: 1px solid rgba(224, 216, 184, 0.8);">
             <span class="fw-bold fs-4 text-dark"><i class="mdi mdi-home-city text-warning"></i> Gestión Casas</span>
           </a>
         </div>
@@ -25,14 +25,14 @@ function MostrarSidebar() {
           <li class="nav-item nav-category"><span class="nav-link text-muted fw-bold">Navegación</span></li>
 
 <li class="nav-item menu-items">
-  <a class="nav-link" href="consultarCasas.php">
+  <a class="nav-link" href="ConsultarCasas.php">
     <span class="menu-icon"><i class="mdi mdi-home-search text-dark"></i></span>
     <span class="menu-title text-dark p-2">Consulta de casas</span>
   </a>
 </li>
 
 <li class="nav-item menu-items">
-  <a class="nav-link" href="alquilarCasa.php">
+  <a class="nav-link" href="AlquilarCasa.php">
     <span class="menu-icon"><i class="mdi mdi-key-variant text-dark"></i></span>
     <span class="menu-title text-dark p-2">Alquiler de casas</span>
   </a>
