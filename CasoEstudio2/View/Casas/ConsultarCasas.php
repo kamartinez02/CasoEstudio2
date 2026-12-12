@@ -124,7 +124,7 @@ $casas = ConsultarCasas();
                     Propiedades disponibles y reservadas con mensualidad entre <strong>₡115,000</strong> y <strong>₡180,000</strong>
                 </p>
             </div>
-            <a href="/CasoEstudio2/View/Casas/AlquilarCasa.php" class="btn btn-ambar">
+            <a href="AlquilarCasa.php" class="btn btn-ambar">
                 <i class="bi bi-key-fill me-1"></i> Alquilar una Casa
             </a>
         </div>
@@ -152,8 +152,8 @@ $casas = ConsultarCasas();
                         <?php if (!empty($casas)): ?>
                             <?php foreach ($casas as $casa): ?>
                                 <?php
-                                $esDisponible = $estadoTexto === 'Disponible';
                                 $estadoTexto  = $casa['Estado'];
+                                $esDisponible = $estadoTexto === 'Disponible';
                                 $badgeClass   = $esDisponible ? 'badge-disponible' : 'badge-reservada';
 
                                 $fechaFormateada = $casa['FechaAlquilerFormateada'] ?: '—';
